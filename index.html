@@ -62,6 +62,56 @@
     <p>Stop. Check. Verify. Then Click.</p>
 </section>
 
+<!-- CYBERSECURITY QUIZ SECTION -->
+<section class="content" id="quiz">
+
+    <h2>Test Your Cybersecurity Knowledge</h2>
+
+    <p>Answer these questions and discover how much you know about online safety.</p>
+
+    <div class="card" style="margin: 30px auto; max-width: 600px;">
+
+        <h3 id="quiz-question">Ready to test your knowledge?</h3>
+
+        <div id="quiz-options"></div>
+
+        <p id="quiz-feedback"></p>
+
+        <button onclick="startQuiz()">Start Quiz</button>
+
+        <button id="next-question"
+                onclick="nextQuestion()"
+                style="display:none;">
+            Next Question
+        </button>
+
+    </div>
+
+</section>
+
+<!-- PASSWORD SECURITY SECTION -->
+<section class="content" id="password">
+
+    <h2>Password Strength Checker</h2>
+
+    <p>Test how strong your password is.</p>
+
+    <div class="card" style="margin: 30px auto;">
+
+        <input
+            type="password"
+            id="password-input"
+            placeholder="Enter a sample password"
+            oninput="checkPassword()">
+
+        <p id="password-feedback"></p>
+
+        <p>Use a sample password, not your real password.</p>
+
+    </div>
+
+</section>
+
 <footer>
     <p>&copy; 2027 Think Before You Click. All Rights Reserved.</p>
 </footer>
