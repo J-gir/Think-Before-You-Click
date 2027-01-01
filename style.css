@@ -150,4 +150,47 @@ footer {
     .card {
         width: 100%;
     }
+
+    .report-contact {
+    background: #102b4e;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.report-contact h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.report-contact p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.contact-options {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.contact-btn {
+    background: #ffc857;
+    color: #102b4e;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.contact-btn:hover {
+    background: #ffffff;
+}
+
+.contact-btn.whatsapp {
+    background: #25D366;
+    color: white;
+}
 }
